@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./product.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+   <div class="navbar">
+    <!-- <div class="logo">PRODUCT ADMIN</div> -->
+
+     <div class="nav">
+       <h3>PRODUCT ADMIN</h3> 
+       <a href="./index.html"><i class="fa-solid fa-gauge"></i><span>Dashboard</span></a>
+       <a href=""><i class="fa-solid fa-file"></i></i>Reports</a>
+       <a href=""><i class="fa-solid fa-cart-shopping"></i>Products</a>
+       <a href="./products.html"><i class="fa-solid fa-user"></i>Accounts</a>
+       <a href=""><i class="fa-solid fa-sliders"></i>Settings</a>
+       <p>Admin,Logout</p>
+    </div>
+
+    <!-- <div class="nav-menu">
+        <div class="nav-item" ><i class="fa-solid fa-gauge"></i>Dashboard</div>
+        <div class="nav-item"><i class="fa-solid fa-file"></i>Reports</div>
+        <div class="nav-item"><i class="fa-solid fa-cart-shopping"></i>Products</div>
+        <div class="nav-item active"><i class="fa-solid fa-user"></i>Accounts</div>
+        <div class="nav-item"><i class="fa-solid fa-sliders"></i>Settings</div>
+    </div> -->
+
+    <!-- <div class="admin">Admin, Logout</div> -->
+</div>
+<div class="container">
+    <div class="card">
+        <h3>List of Accounts</h3>
+        <label>Accounts</label>
+        <select>
+            <option>Select account</option>
+            <option>Admin</option>
+            <option>User</option>
+        </select>
+    </div>
+
+    <div class="grid">
+
+        <div class="card avatar">
+            <h3>Change Avatar</h3>
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe" alt="Avatar">
+            <button class="btn">UPLOAD NEW PHOTO</button>
+        </div>
+
+        <div class="card">
+            <h3>Account Settings</h3>
+
+            <div class="form-grid">
+
+                <div>
+                <label for="">Account Number</label><br>
+                <input type="text" ><br>
+                <label for="">Password</label><br>
+                <input type="password" ><br>
+                 <label for="">Phone </label><br>
+                <input type="text"><br><br>
+                </div>
+
+                <div class="form-grid1">
+                <label for="">Account Email</label><br>
+                <input type="email" ><br>
+                <label for="">Re-enter Password</label><br>
+                <input type="password" ><br><br>
+                <button class="btn1">UPDATE YOUR PROFILE</button>
+                </div>
+
+            </div>
+            
+            <button class="delete-btn">DELETE YOUR ACCOUNT</button>
+        </div>
+
+    </div>
+</div>
+ 
+</body>
+</html>

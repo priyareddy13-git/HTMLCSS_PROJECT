@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="nav">
+       <h3>PRODUCT ADMIN</h3> 
+       <a href=""><i class="fa-solid fa-gauge"></i><span>Dashboard</span></a>
+       <a href=""><i class="fa-solid fa-file"></i></i>Reports</a>
+       <a href=""><i class="fa-solid fa-cart-shopping"></i>Products</a>
+       <a href="./products.html"><i class="fa-solid fa-user"></i>Accounts</a>
+       <a href=""><i class="fa-solid fa-sliders"></i>Settings</a>
+       <p>Admin,Logout</p>
+    </div>
+    <div><br>
+        <p>Welcome back,<b>Admin</b></p><br>
+    </div>
+    
+
+<div class="dashboard">
+
+  <div class="card">
+    <h3>Latest Hits</h3>
+    <div class="chart-placeholder"><img src="line graph.jpeg" alt="" width="720" height="250"></div>
+  </div>
+
+  <div class="card">
+    <h3>Performance</h3>
+    <div class="chart-placeholder"><img src="bar graph.jpeg" alt="" width="720" height="250"></div>
+  </div>
+
+  <div class="card">
+    <h3>Storage Information</h3>
+    <div class="chart-placeholder circle"><img src="pie chart.jpeg" alt="" width="720" height="250"></div>
+  </div>
+ 
+  <div class="card">
+    <h3>Notification List</h3>
+   <div id="linenot">
+<div class="merge1">
+    <div class="notification">
+      <img src="https://i.pravatar.cc/50?img=1">
+      <div>
+        <p><strong>Jessica</strong> and 6 others sent you new
+          <mark>product updates</mark>.
+        </p>
+        <small>6h ago</small>
+      </div>
+    </div>
+
+    <div class="notification">
+      <img src="https://i.pravatar.cc/50?img=2">
+      <div>
+        <p><strong>Oliver Too</strong> and 6 others sent you existing
+          <mark>product updates</mark>.
+        </p>
+        <small>6h ago</small>
+      </div>
+    </div>
+
+    <div class="notification">
+      <img src="notification-01.jpg">
+      <div>
+        <p><strong>Edward</strong> and 6 others sent you existing
+          <mark>product updates</mark>.
+        </p>
+        <small>6h ago</small>
+      </div>
+    </div>
+
+    <div class="notification">
+      <img src="notification-02.jpg">
+      <div>
+        <p><strong>James</strong> and 6 others sent you 
+          <mark>order updates</mark>.
+        </p>
+        <small>6h ago</small>
+      </div>
+    </div>
+
+    <div class="notification">
+      <img src="notification-03.jpg">
+      <div>
+        <p><strong>Harry</strong> and 6 others sent you 
+          <mark>product updates</mark>.
+        </p>
+        <small>3h ago</small>
+      </div>
+    </div>
+
+    
+
+    <div class="notification">
+      <img src="https://i.pravatar.cc/50?img=3">
+      <div>
+        <p><strong>Victoria</strong> and 6 others sent you
+          <mark>order updates</mark>.
+        </p>
+        <small>2h ago</small>
+      </div>
+    </div>
+   
+  </div>
+  <div class="merge">
+<div class="line1"></div>
+<div class="line2"></div>
+   </div>
+  </div> 
+</div>
+
+
+
+</div><br>
+<h2>Orders List</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ORDER NO.</th>
+            <th>STATUS</th>
+            <th>OPERATORS</th>
+            <th>LOCATION</th>
+            <th>DISTANCE</th>
+            <th>START DATE</th>
+            <th>EST DELIVERY DUE</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>#122349</td>
+            <td class="status"><span class="dot moving"></span>Moving</td>
+            <td>Oliver Trag</td>
+            <td>London, UK</td>
+            <td>485 km</td>
+            <td>16:00, 12 NOV 2018</td>
+            <td>08:00, 18 NOV 2018</td>
+        </tr>
+        <tr>
+            <td>#122348</td>
+            <td class="status"><span class="dot pending"></span>Pending</td>
+            <td>Jacob Miller</td>
+            <td>London, UK</td>
+            <td>360 km</td>
+            <td>11:00, 10 NOV 2018</td>
+            <td>04:00, 14 NOV 2018</td>
+        </tr>
+        <tr>
+            <td>#122347</td>
+            <td class="status"><span class="dot cancelled"></span>Cancelled</td>
+            <td>George Wilson</td>
+            <td>London, UK</td>
+            <td>340 km</td>
+            <td>12:00, 22 NOV 2018</td>
+            <td>06:00, 28 NOV 2018</td>
+        </tr>
+        <tr>
+            <td>#122346</td>
+            <td class="status"><span class="dot moving"></span>Moving</td>
+            <td>William Aung</td>
+            <td>London, UK</td>
+            <td>218 km</td>
+            <td>15:00, 10 NOV 2018</td>
+            <td>09:00, 14 NOV 2018</td>
+        </tr>
+        <tr>
+            <td>#122345</td>
+            <td class="status"><span class="dot pending"></span>Pending</td>
+            <td>Harry Ryan</td>
+            <td>London, UK</td>
+            <td>280 km</td>
+            <td>15:00, 11 NOV 2018</td>
+            <td>09:00, 17 NOV 2018</td>
+        </tr>
+        <tr>
+            <td>#122344</td>
+            <td class="status"><span class="dot pending"></span>Pending</td>
+            <td>Michael Jones</td>
+            <td>London, UK</td>
+            <td>218 km</td>
+            <td>18:00, 12 OCT 2018</td>
+            <td>06:00, 18 OCT 2018</td>
+        </tr>
+    </tbody>
+</table>
+<footer>
+    <p>Copyright © 2018 All rights reserved.Design:Template Mo</p>
+</footer>
+</body>
+</html>
